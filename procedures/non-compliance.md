@@ -1,5 +1,13 @@
 # Non-compliance and remediation
 
-The program owner records the suspected issue, affected releases and delivery channels, relevant terms and evidence. Preserve the original release materials. Where continued distribution could breach a license, stop the affected distribution until the issue is resolved. Obtain qualified legal advice where the obligations or required remedy are unclear.
+Use this procedure for a suspected license issue found through an [inquiry](inquiries.md), an internal [distribution check](distribution.md), or a later review. A reported issue is not a legal finding; keep evidence and decide what can safely continue.
 
-Work from the affected package: reproduce what a recipient received, compare it with the approved bill of materials and license terms, and record the cause. Correct the material or distribution, verify the correction against the license and package, update the evidence archive, and notify affected recipients when needed. Record the decision, the evidence and the closure date. Update release checks to address the cause before recurrence.
+| Step | Required action |
+| --- | --- |
+| Triage | Record the affected component, release, actual delivery route, observed condition and relevant terms. Preserve the original artifact, hashes and records. |
+| Contain | Block or pause affected delivery where the issue could cause further non-compliance. Refer disputed facts or unclear terms to the designated legal resource. |
+| Correct | Fix the affected notices, source delivery, packaging or integration. Where an established installation points to a fixed digest, preserve the original artifact and coordinate the corrected artifact with the version and pointer that reference it. |
+| Verify | Use the [distribution and artifact checks](distribution.md) on the corrected path as a recipient. Recheck the affected [release archive](artifacts.md). |
+| Close | Record the fix, verification, affected parties informed where needed, release authorization and follow-up. Update the procedure or release check that would have caught the problem. |
+
+Track open findings in the [program review process](../records/README.md). Do not treat a correction to a later package as proof that the older distribution was compliant. [Return to the repository guide](../README.md).

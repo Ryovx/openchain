@@ -1,9 +1,10 @@
 # License compliance inquiries
 
-Use the public route in the [README](../README.md). The program owner monitors the route and handles requests for notices, corresponding source, or suspected license non-compliance.
+The [repository guide](../README.md#license-questions) gives the public contact for a license question, a notice request, a request for corresponding source, or a possible distribution issue. The program owner handles incoming requests and keeps case records private.
 
-1. Record the date, contact, release and issue in the private case log. Confirm receipt and ask for missing information needed to identify the release.
-2. Retrieve the matching release inventory, artifact bundle and distribution record. Verify what was supplied and what the applicable license requires. Provide the appropriate notices, source or offer details through a working route. If the license requirements or facts are unclear, escalate before giving an assurance or rejecting a request.
-3. If there may be a compliance problem, open a [remediation case](non-compliance.md) and keep the requester informed without disclosing private information. Log the response and materials supplied, then record the outcome and close date.
+1. Record the date, contact, project and release, and what the requester needs. Acknowledge the request and ask for only the information needed to identify the delivery.
+2. Retrieve the matching [release evidence and artifacts](artifacts.md). Check the terms and what the recipient actually obtained. Provide the applicable materials, or explain how the recipient can obtain them through the verified route.
+3. If the facts or obligations are unclear, route the question to the designated legal resource before giving an assurance or refusing a request. If there may be a distribution issue, open a [remediation case](non-compliance.md) and give relevant updates without disclosing private information.
+4. Record the response, materials supplied, case disposition and close date. Keep the release evidence available while a request is open.
 
-Check the contact route when adopting or changing the program, and during program review. Retain the test result. Replace an unreachable route promptly and verify the replacement before advertising it.
+Test the public contact when the route is introduced or changed and during the [program review](../records/README.md). A working link is not proof of mailbox receipt; record the end-to-end result separately. [Return to the repository guide](../README.md).
