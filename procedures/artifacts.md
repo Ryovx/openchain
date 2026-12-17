@@ -1,0 +1,7 @@
+# Compliance artifacts and archives
+
+Build the release's license bundle from the approved inventory. Depending on the applicable terms, it may include license texts, copyright and attribution notices, a NOTICE file, change notices, and exact corresponding source and build material or an allowed written offer. Keep the format and delivery method tied to the applicable license and release channel. A bill of materials is an internal control and does not replace materials recipients must receive.
+
+Before distribution, verify that the intended audience can access every required artifact. Check that artifact names, hashes, source revision and package version match. Save the materials supplied, bill of materials, license decisions, packaging checks, release hashes and distribution locations as one release record. Keep required recipient-facing materials available as the license requires; keep internal evidence in a separate private archive.
+
+Record the last date the release is offered and the retention requirement for each artifact. Retain materials for the longer of the period the applicable licenses require and the reasonable period determined for the product, jurisdiction and customer contracts, measured from the last offer where applicable. Extend the date when an old release is offered again or an obligation changes. If a request arrives before a planned deletion, hold the relevant material until the case and retention requirements are settled. Do not claim the archive is complete until the release record exists and its materials can be retrieved.
