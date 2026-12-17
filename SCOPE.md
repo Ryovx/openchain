@@ -1,0 +1,7 @@
+# Program scope
+
+Ryovx reviews every repository in its GitHub organization to identify what software it supplies. The release boundary is the unit of review. The scope covers software Ryovx distributes under its control, in source or binary form, including ORIGIN Framework, the Termux software and any Ryovx OS release supplied by Ryovx. The OS being proprietary does not limit a recipient's rights under the licenses of the components shipped with it. A private build or tree that has not been supplied is not evidence of a distribution.
+
+The inventory for each in-scope release covers third-party code, patches, vendored files, transitive dependencies, bundled runtime components, and installer-fetched components where Ryovx's supply or integration creates a license obligation. Build-only tools stay outside the release inventory when no relevant material is supplied or incorporated and their terms create no release obligation. Standalone publications or media are outside this software scope unless packaged into supplied software, and their own license terms still apply. External projects are not covered merely because Ryovx contributes to them.
+
+Before the first release under this program, record the in-scope product and release channels. For a new product, installer, package format, customer handoff, or delivery channel, record what Ryovx supplies, who receives it, and where it is available. Record the inclusion or exclusion decision and rationale. Revisit that decision whenever how the product is supplied changes.
