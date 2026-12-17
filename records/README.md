@@ -1,9 +1,19 @@
-# Program review log
+# Program review records
 
-The program owner records an initial review against the full checklist before claiming conformance. If conformance is established, review it at least every 18 months and sooner when scope, delivery, ownership, the inquiry route, or the applicable standard changes materially. Schedule the next due date from the completed review. A review with open blocking gaps is not a conformance finding.
+The program owner reviews the program against the [evidence map](../CHECKLIST.md) before making a conformance affirmation. The public repository defines what evidence must exist; detailed release, assessment, legal and case records remain private.
 
-| Review date | Scope and standard version | Evidence checked | Findings and next actions | Owner | Next due |
-| --- | --- | --- | --- | --- | --- |
-| No completed review recorded here | | | | | |
+## Run a review
 
-Keep detailed evidence privately. Do not add customer details, case contents, confidential build information or counsel records here. Add a dated conformance statement only when the program owner has checked the evidence and can affirm all applicable requirements.
+1. Confirm the [scope](../SCOPE.md), supported channels, role assignments and current [policy](../POLICY.md).
+2. Check actual release inventories and archive retrieval; test the public inquiry route. Check participant awareness, assessed competence, resourcing and access to relevant legal expertise.
+3. Record which requirements are supported, which are open, who owns each action and the next review date. Verify corrective actions against the actual artifacts rather than closing them from a description alone.
+4. Affirm conformance only when the applicable requirements are supported by evidence. Record the date, scope and version of the standard. Review at least every 18 months after a completed conformance review, and sooner if scope, ownership, delivery, the inquiry route or the applicable standard changes materially.
+
+| Review record field | What to record |
+| --- | --- |
+| Date and reviewer | Actual review date and responsible reviewer. |
+| Scope and standard | Projects, delivery channels and standard/version reviewed. |
+| Evidence and findings | References to the records examined, open items, owners and due dates. |
+| Outcome and next review | Readiness finding or conformance affirmation, and the next review due date. |
+
+No completed conformance review is recorded in this public repository. [Return to the repository guide](../README.md).
