@@ -1,12 +1,17 @@
 # Open-source contributions
 
-For inbound changes, follow the receiving repository's own contribution and license terms. In particular, [Termux Claude Code has its own contribution guide](https://github.com/Ryovx/Termux-Claude-Code/blob/main/CONTRIBUTING.md); this policy does not replace it. Review third-party material in a contribution the same way as a new dependency. If its origin or license cannot be established, ask for provenance or decline the material before merging.
+This policy applies to material accepted into a Ryovx project and to changes Ryovx proposes upstream. A receiving project's instructions still apply. For example, [Termux-Claude-Code has its own contribution guide](https://github.com/Ryovx/Termux-Claude-Code/blob/main/CONTRIBUTING.md). This policy does not open contributions on a repository that does not accept them.
 
-For changes Ryovx sends upstream:
+## Inbound changes
 
-1. Read the receiving project's license and contributor instructions. Check for a DCO, CLA, or other terms before submitting. Do not accept contributor terms on behalf of Ryovx without the program owner's approval.
-2. Check the whole patch, including added files, tests, fixtures and copied examples. Send code Ryovx has the right to submit. Remove confidential material, proprietary code, credentials, and customer data. Preserve attribution.
-3. Have the program owner approve the exact changes and contribution terms. Record the upstream project, submission link or commit, applicable terms, and decision in the contribution record.
-4. When a local patch is accepted upstream, record the upstream version that carries it. Remove the local patch only after the replacement release has been verified.
+1. Check what the contribution adds: source, examples, assets, fixtures, third-party files and dependencies. Ask the contributor for provenance if it is not clear from the change.
+2. Confirm that the material can be accepted under the repository's terms. Record licenses and attribution in the [component inventory](procedures/components.md) where applicable. Do not merge material if the required permissions are unresolved.
+3. Review any new obligations in the next [distribution check](procedures/distribution.md). A merged pull request is not approval to ship all its contents through every channel.
 
-The owner communicates and records awareness of this policy using the induction and policy-change procedure in [Roles](ROLES.md).
+## Upstream contributions
+
+1. Read the upstream license and contribution terms. Check whether the project requires a DCO, CLA or another agreement. Only the program owner may approve accepting terms on behalf of Ryovx.
+2. Check the exact patch for rights, attribution, secrets, private information, confidential material and proprietary code. Send only material Ryovx has the right to submit.
+3. Record the receiving project, applicable terms, approval and submission or commit reference privately. If an upstream release supersedes a local patch, record the matching upstream version and verify it before removing the local patch.
+
+Use [role induction and policy updates](ROLES.md) to communicate this policy. Route unresolved rights or obligations through [non-compliance and remediation](procedures/non-compliance.md) if the affected material has already been distributed.

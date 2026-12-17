@@ -1,12 +1,20 @@
-# Roles and competencies
+# Program roles
 
-| Role | Responsibilities under this program |
+The Founder, Chairman & CEO is the program owner and the only person who performs release work. The program owner sets [scope](SCOPE.md), maintains the [policy](POLICY.md), verifies release evidence, handles external compliance inquiries and approves or blocks distribution. The program owner also records time and resources, tracks corrective actions and runs the [program review](records/README.md).
+
+| Role | Relationship to the program |
 | --- | --- |
-| Founder, Chairman & CEO | Owns the program, approves its scope and policies, handles external compliance inquiries, and decides whether an affected release can proceed. Records the outcome of each program review. |
-| Chief Financial Officer | Records the time and resources allocated to the program. Acts as the in-house legal expert for license questions and records the advice or escalation needed. An unresolved material question blocks the affected distribution or contribution. |
-| Chief Content Officer | When content is included in supplied software, identifies its source and records the applicable permissions, attribution and distribution requirements for review. |
-| Software Developer | Builds software and may be assigned release work under the program owner's approval. |
+| Founder, Chairman & CEO | Owns compliance and performs and approves release work. |
+| Chief Financial Officer | Serves as the in-house legal escalation route for license questions. This is a support role, not a release role. |
+| Chief Content Officer | Has no assigned release or compliance tasks under the current program. |
+| Software Developer | Develops software. This role has no assigned release or compliance tasks under the current program. |
 
-Competence is assessed against the work assigned. Release work requires tracing components to source and version, verifying license and notice files, documenting local modifications, and checking the package against its bill of materials. Content review requires verifying permissions for the intended distribution and preserving attribution. License review requires identifying obligations and restrictions, evaluating the actual combination and delivery method, and escalating issues outside the available expertise. Program oversight requires reviewing records, deciding scope and resourcing, and withholding release approval until applicable requirements are met.
+## Awareness and competence
 
-Before assigning program work and after policy changes, the owner provides the [open-source policy](POLICY.md), [scope](SCOPE.md), [contribution policy](CONTRIBUTING.md), and relevant [release procedures](procedures/distribution.md). The owner records the versions reviewed, the date, and each participant's acknowledgement of the objectives, assigned responsibilities and consequences of missing a requirement. The owner records the result of a role-specific assessment using an actual work sample. Keep participant assessments, resourcing decisions and escalation details in the private program records.
+The program owner records review of the current policy, scope, [contribution policy](CONTRIBUTING.md) and relevant [release procedures](procedures/distribution.md). The record identifies the versions reviewed, the date, the program objectives, the expected work and the consequences of a missing release check.
+
+Release competence covers tracing a component to its exact source, verifying the applicable license and notices, comparing the release package to its inventory, and knowing when to escalate. Assess and record the result against an actual release. Do not infer competence from a title or the existence of a written procedure. If another person is assigned program work later, complete the awareness and role-specific competence checks before relying on that person for the assignment.
+
+## Legal escalation and resourcing
+
+Record the available expertise and working escalation route privately. If a question exceeds the support available, keep the affected delivery blocked until the program owner obtains the appropriate review or changes the release. Record the time, resources and decisions for the actual scope; keep personal details and assessments out of this repository.
