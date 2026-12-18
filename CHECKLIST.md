@@ -12,11 +12,11 @@ Start with the [program guide](README.md) for navigation. Use the [review proces
 | 2 | Procedure for telling participants about the policy | [ROLES.md](ROLES.md); record induction and policy changes privately. |
 | 3 | Identify program roles and responsibilities | [ROLES.md](ROLES.md); confirm the assignments. |
 | 4 | Document competencies required for each role | [ROLES.md](ROLES.md). |
-| 5 | Document competence assessment for each participant | Operating evidence open: private dated assessment with a worked example and result. |
-| 6 | Record awareness of the policy and where it lives | Operating evidence open: private acknowledgement of policy version and location. |
-| 7 | Record awareness of program objectives | Operating evidence open: private acknowledgement of the objectives. |
-| 8 | Record awareness of expected contributions to the program | Operating evidence open: private acknowledgement of responsibilities and expected work. |
-| 9 | Record awareness of consequences if requirements are missed | Operating evidence open: private acknowledgement of release blocks, escalation and remediation duties. |
+| 5 | Document competence assessment for each participant | Operating evidence open: private dated assessment with a worked example and result. The three-case worksheet exists; no result is recorded yet. |
+| 6 | Record awareness of the policy and where it lives | Recorded 2026-12-17 against revision `6a34d2d`; the acknowledgement is kept privately. A later revision needs its own acknowledgement. |
+| 7 | Record awareness of program objectives | Recorded 2026-12-17 against revision `6a34d2d`; kept privately, same condition as row 6. |
+| 8 | Record awareness of expected contributions to the program | Recorded 2026-12-17 against revision `6a34d2d`; kept privately, same condition as row 6. |
+| 9 | Record awareness of consequences if requirements are missed | Recorded 2026-12-17 against revision `6a34d2d`; kept privately, same condition as row 6. |
 | 10 | Process for deciding program scope | [SCOPE.md](SCOPE.md); retain the actual scope decisions. |
 | 11 | Written scope and limits | [SCOPE.md](SCOPE.md); owner confirms covered products, releases and channels. |
 | 12 | Procedure to review and document license rights, restrictions and obligations | [procedures/components.md](procedures/components.md); apply to an actual release inventory. |
